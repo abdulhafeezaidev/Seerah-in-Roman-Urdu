@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Outer square -->
+    <path
+        android:fillColor="#18D4AF37"
+        android:pathData="M10,10 L38,10 L38,38 L10,38 Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFD4AF37" />
+    <!-- Rotated 45-degree square forming 8-pointed Rub el Hizb -->
+    <path
+        android:fillColor="#18D4AF37"
+        android:pathData="M24,4 L44,24 L24,44 L4,24 Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFD4AF37" />
+    <!-- Inner delicate circle accent -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,13 A11,11 0 1,1 23.99,13 Z"
+        android:strokeWidth="1"
+        android:strokeColor="#66D4AF37" />
+</vector>
