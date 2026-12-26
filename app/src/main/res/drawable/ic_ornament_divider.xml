@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="16dp"
+    android:viewportWidth="240"
+    android:viewportHeight="16">
+    <!-- Left ornamental line -->
+    <path
+        android:pathData="M8,8 L98,8"
+        android:strokeWidth="1.1"
+        android:strokeColor="#FFD4AF37"
+        android:strokeAlpha="0.65" />
+    <!-- Left small dot -->
+    <path
+        android:fillColor="#AAD4AF37"
+        android:pathData="M104,8 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+    <!-- Center diamond -->
+    <path
+        android:fillColor="#FFD4AF37"
+        android:pathData="M120,2 L127,8 L120,14 L113,8 Z" />
+    <!-- Inner diamond cutout ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M120,4.5 L124,8 L120,11.5 L116,8 Z"
+        android:strokeWidth="0.8"
+        android:strokeColor="#66FFFFFF" />
+    <!-- Right small dot -->
+    <path
+        android:fillColor="#AAD4AF37"
+        android:pathData="M136,8 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+    <!-- Right ornamental line -->
+    <path
+        android:pathData="M142,8 L232,8"
+        android:strokeWidth="1.1"
+        android:strokeColor="#FFD4AF37"
+        android:strokeAlpha="0.65" />
+</vector>
